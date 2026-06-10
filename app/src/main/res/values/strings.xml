@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Localizador com Alerta</string>
+    <string name="btn_obter_localizacao">Obter Localização</string>
+    <string name="btn_vibrar">Vibrar</string>
+</resources>
